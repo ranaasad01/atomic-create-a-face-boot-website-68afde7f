@@ -1,0 +1,375 @@
+import { Product } from "./types";
+
+export const products: Product[] = [
+  {
+    id: "1",
+    name: "Obsidian Combat Boot",
+    price: 289,
+    originalPrice: 349,
+    images: [
+      "/images/obsidian-combat-boot-main.jpg",
+      "/images/obsidian-combat-boot-side.jpg",
+      "/images/obsidian-combat-boot-sole.jpg",
+      "/images/obsidian-combat-boot-detail.jpg",
+    ],
+    category: "Combat",
+    colors: ["#1a1a1a", "#4a3728", "#2c3e50"],
+    sizes: [6, 7, 8, 9, 10, 11, 12],
+    rating: 4.8,
+    reviewCount: 124,
+    description:
+      "The Obsidian Combat Boot is engineered for those who demand both style and substance. Crafted from full-grain leather with a reinforced toe cap and oil-resistant rubber sole, this boot transitions seamlessly from urban streets to rugged terrain. The padded collar and moisture-wicking lining ensure all-day comfort.",
+    features: [
+      "Full-grain leather upper",
+      "Reinforced steel toe cap",
+      "Oil & slip-resistant rubber outsole",
+      "Padded collar and tongue",
+      "Moisture-wicking interior lining",
+      "YKK side zipper for easy on/off",
+    ],
+    badge: "Best Seller",
+    inStock: true,
+    reviews: [
+      {
+        id: "r1",
+        author: "Marcus T.",
+        avatar: "https://m.media-amazon.com/images/I/71uGyZm7SbL._AC_UF1000,1000_QL80_.jpg",
+        rating: 5,
+        date: "2024-11-15",
+        title: "Absolutely worth every penny",
+        body: "I've owned many combat boots over the years, but these are on another level. The leather quality is exceptional and they broke in within a week. Highly recommend.",
+        verified: true,
+      },
+      {
+        id: "r2",
+        author: "Sophia R.",
+        avatar: "https://www.wings2fashion.com/blogs/wp-content/uploads/2024/12/1687934304873005edb4b7a3443a1993646d1ab50b42f.jpg",
+        rating: 5,
+        date: "2024-10-28",
+        title: "Perfect for everyday wear",
+        body: "Bought these for daily commuting and they've held up beautifully. The side zipper is a game changer. Fits true to size.",
+        verified: true,
+      },
+      {
+        id: "r3",
+        author: "James K.",
+        avatar: "https://www.wings2fashion.com/blogs/wp-content/uploads/2024/12/1687934304873005edb4b7a3443a1993646d1ab50b42f.jpg",
+        rating: 4,
+        date: "2024-10-10",
+        title: "Great boot, slight break-in period",
+        body: "Quality is top notch. Took about two weeks to fully break in but now they're incredibly comfortable. The sole grip is excellent.",
+        verified: true,
+      },
+    ],
+  },
+  {
+    id: "2",
+    name: "Aurelius Chelsea Boot",
+    price: 245,
+    images: [
+      "/images/aurelius-chelsea-boot-main.jpg",
+      "/images/aurelius-chelsea-boot-side.jpg",
+      "/images/aurelius-chelsea-boot-back.jpg",
+    ],
+    category: "Chelsea",
+    colors: ["#1a1a1a", "#8B4513", "#c8a96e"],
+    sizes: [6, 7, 8, 9, 10, 11],
+    rating: 4.7,
+    reviewCount: 89,
+    description:
+      "The Aurelius Chelsea Boot redefines modern elegance. With its sleek silhouette, elastic side panels, and hand-stitched detailing, this boot is the cornerstone of any sophisticated wardrobe. The leather sole with rubber heel insert provides durability without sacrificing refinement.",
+    features: [
+      "Premium calfskin leather",
+      "Elastic side panels for easy wear",
+      "Hand-stitched welt construction",
+      "Leather and rubber combination sole",
+      "Pull tab at heel",
+      "Cushioned insole",
+    ],
+    badge: "New Arrival",
+    inStock: true,
+    reviews: [
+      {
+        id: "r4",
+        author: "Elena M.",
+        avatar: "https://images.squarespace-cdn.com/content/v1/55043d4ee4b014e3fcfc125d/1604158264841-13SSFBQG7PEVFE89UFBS/For+the+love+of+beauty%3A+craftsmanship",
+        rating: 5,
+        date: "2024-11-20",
+        title: "Stunning craftsmanship",
+        body: "These are the most beautiful boots I've ever owned. The leather is buttery soft and the gold detailing is subtle but luxurious. Perfect for both office and evening wear.",
+        verified: true,
+      },
+      {
+        id: "r5",
+        author: "David L.",
+        avatar: "https://hayden-hill.com/cdn/shop/articles/a_woman_sitting_on_steps_dressed_in_a_casual_white_shirt_chunky_knit_vest_and_leggings_efafac7d-07cb-41cb-ab9f-f14a615c7487.jpg?v=1761223582&width=806",
+        rating: 4,
+        date: "2024-11-05",
+        title: "Elegant and comfortable",
+        body: "Exactly what I was looking for. The elastic panels make them easy to slip on and the fit is perfect. Very comfortable for long days.",
+        verified: true,
+      },
+    ],
+  },
+  {
+    id: "3",
+    name: "Phantom Moto Boot",
+    price: 319,
+    originalPrice: 389,
+    images: [
+      "/images/phantom-moto-boot-main.jpg",
+      "/images/phantom-moto-boot-side.jpg",
+      "/images/phantom-moto-boot-buckle.jpg",
+    ],
+    category: "Moto",
+    colors: ["#1a1a1a", "#2c2c2c"],
+    sizes: [7, 8, 9, 10, 11, 12],
+    rating: 4.9,
+    reviewCount: 67,
+    description:
+      "Born from the intersection of rebellion and refinement, the Phantom Moto Boot channels raw energy into a polished silhouette. Triple-buckle hardware, a stacked heel, and thick-cut leather make this the definitive statement boot for the modern iconoclast.",
+    features: [
+      "Thick-cut full-grain leather",
+      "Triple antique brass buckle hardware",
+      "Stacked 1.5-inch heel",
+      "Reinforced ankle support",
+      "Vibram rubber outsole",
+      "Interior zip closure",
+    ],
+    badge: "Limited Edition",
+    inStock: true,
+    reviews: [
+      {
+        id: "r6",
+        author: "Alex P.",
+        avatar: "https://cdn.shopify.com/s/files/1/2609/4038/files/cu737c.webp?v=1717794746",
+        rating: 5,
+        date: "2024-11-18",
+        title: "The ultimate statement boot",
+        body: "I get compliments every single time I wear these. The buckle hardware is solid and the leather is incredibly thick and durable. Worth every cent.",
+        verified: true,
+      },
+    ],
+  },
+  {
+    id: "4",
+    name: "Vanguard Lace-Up Boot",
+    price: 199,
+    images: [
+      "/images/vanguard-lace-up-boot-main.jpg",
+      "/images/vanguard-lace-up-boot-side.jpg",
+      "/images/vanguard-lace-up-boot-top.jpg",
+    ],
+    category: "Lace-Up",
+    colors: ["#1a1a1a", "#4a3728", "#556B2F"],
+    sizes: [6, 7, 8, 9, 10, 11, 12, 13],
+    rating: 4.6,
+    reviewCount: 203,
+    description:
+      "The Vanguard Lace-Up Boot is your everyday workhorse — built tough, styled sharp. Featuring a classic lace-up silhouette with a modern chunky sole, this boot handles everything from city streets to weekend adventures with effortless style.",
+    features: [
+      "Waxed canvas and leather upper",
+      "Chunky lug sole for traction",
+      "Speed-hook lacing system",
+      "Cushioned EVA midsole",
+      "Breathable mesh lining",
+      "Water-resistant treatment",
+    ],
+    inStock: true,
+    reviews: [
+      {
+        id: "r7",
+        author: "Ryan C.",
+        avatar: "https://i.redd.it/xuk7lh7hrdlc1.jpeg",
+        rating: 5,
+        date: "2024-11-12",
+        title: "My go-to everyday boot",
+        body: "These have replaced my sneakers as my daily driver. Incredibly versatile and the chunky sole adds just the right amount of edge. Sizing is spot on.",
+        verified: true,
+      },
+      {
+        id: "r8",
+        author: "Nina W.",
+        avatar: "https://i.redd.it/xuk7lh7hrdlc1.jpeg",
+        rating: 4,
+        date: "2024-10-30",
+        title: "Great quality for the price",
+        body: "Really impressed with the build quality at this price point. The water resistance has been tested in the rain and it holds up well.",
+        verified: true,
+      },
+    ],
+  },
+  {
+    id: "5",
+    name: "Sovereign Knee Boot",
+    price: 375,
+    images: [
+      "/images/sovereign-knee-boot-main.jpg",
+      "/images/sovereign-knee-boot-side.jpg",
+      "/images/sovereign-knee-boot-detail.jpg",
+    ],
+    category: "Knee-High",
+    colors: ["#1a1a1a", "#8B4513"],
+    sizes: [6, 7, 8, 9, 10],
+    rating: 4.8,
+    reviewCount: 45,
+    description:
+      "Command every room with the Sovereign Knee Boot. This dramatic silhouette features supple Italian leather that molds to your leg over time, a slender block heel for all-day wearability, and a full-length inner zip for effortless entry. The epitome of powerful femininity.",
+    features: [
+      "Italian supple leather upper",
+      "Full-length interior zip",
+      "2-inch block heel",
+      "Stretch panel at calf for fit",
+      "Leather-lined interior",
+      "Rubber heel cap",
+    ],
+    badge: "Premium",
+    inStock: true,
+    reviews: [
+      {
+        id: "r9",
+        author: "Isabella F.",
+        avatar: "https://m.media-amazon.com/images/I/61x17zPYlKL.jpg",
+        rating: 5,
+        date: "2024-11-22",
+        title: "Absolutely stunning",
+        body: "These boots are a work of art. The Italian leather is incredibly soft and the fit is perfect. I've received so many compliments. Worth every penny.",
+        verified: true,
+      },
+    ],
+  },
+  {
+    id: "6",
+    name: "Nomad Desert Boot",
+    price: 175,
+    originalPrice: 210,
+    images: [
+      "/images/nomad-desert-boot-main.jpg",
+      "/images/nomad-desert-boot-side.jpg",
+      "/images/nomad-desert-boot-sole.jpg",
+    ],
+    category: "Desert",
+    colors: ["#c8a96e", "#D2B48C", "#8B7355"],
+    sizes: [6, 7, 8, 9, 10, 11, 12],
+    rating: 4.5,
+    reviewCount: 156,
+    description:
+      "The Nomad Desert Boot strips everything back to essentials — clean lines, premium suede, and a crepe sole that's as comfortable as it looks. Inspired by the original desert boot silhouette but elevated with Face Boot's signature attention to material quality and construction.",
+    features: [
+      "Premium suede upper",
+      "Natural crepe rubber sole",
+      "Two-eyelet lace-up closure",
+      "Unlined for breathability",
+      "Flexible and lightweight construction",
+      "Available in three earth tones",
+    ],
+    inStock: true,
+    reviews: [
+      {
+        id: "r10",
+        author: "Tom H.",
+        avatar: "http://bleubytpg.com/cdn/shop/files/Screenshot2023-09-11at12.11.54PM.png?v=1694452446",
+        rating: 5,
+        date: "2024-11-08",
+        title: "Classic done right",
+        body: "The suede quality is exceptional and the crepe sole is incredibly comfortable. These are my summer-to-fall transition boots every year.",
+        verified: true,
+      },
+    ],
+  },
+  {
+    id: "7",
+    name: "Eclipse Platform Boot",
+    price: 265,
+    images: [
+      "/images/eclipse-platform-boot-main.jpg",
+      "/images/eclipse-platform-boot-side.jpg",
+      "/images/eclipse-platform-boot-platform.jpg",
+    ],
+    category: "Platform",
+    colors: ["#1a1a1a", "#ffffff"],
+    sizes: [5, 6, 7, 8, 9, 10],
+    rating: 4.7,
+    reviewCount: 78,
+    description:
+      "The Eclipse Platform Boot makes a bold architectural statement. A dramatic 2-inch platform sole elevates both your height and your aesthetic, while the sleek leather upper and minimal hardware keep the look clean and modern. This is fashion-forward footwear for those who refuse to blend in.",
+    features: [
+      "Smooth leather upper",
+      "2-inch platform sole",
+      "Chunky block heel",
+      "Side zip closure",
+      "Padded insole",
+      "Lug-pattern rubber outsole",
+    ],
+    badge: "Trending",
+    inStock: true,
+    reviews: [
+      {
+        id: "r11",
+        author: "Zoe A.",
+        avatar: "/images/avatar-zoe.jpg",
+        rating: 5,
+        date: "2024-11-19",
+        title: "Head-turning and comfortable",
+        body: "I was worried the platform would be uncomfortable but these are surprisingly easy to walk in. The leather is gorgeous and the height is perfect.",
+        verified: true,
+      },
+    ],
+  },
+  {
+    id: "8",
+    name: "Ironclad Work Boot",
+    price: 229,
+    images: [
+      "/images/ironclad-work-boot-main.jpg",
+      "/images/ironclad-work-boot-side.jpg",
+      "/images/ironclad-work-boot-sole.jpg",
+    ],
+    category: "Work",
+    colors: ["#4a3728", "#1a1a1a"],
+    sizes: [7, 8, 9, 10, 11, 12, 13],
+    rating: 4.6,
+    reviewCount: 112,
+    description:
+      "The Ironclad Work Boot is built for the long haul. Featuring a composite safety toe, electrical hazard protection, and a slip-resistant outsole, this boot meets the demands of the toughest job sites without sacrificing the Face Boot aesthetic. Work hard, look sharp.",
+    features: [
+      "Full-grain leather upper",
+      "Composite safety toe (ASTM F2413)",
+      "Electrical hazard protection",
+      "Slip and oil-resistant outsole",
+      "Removable cushioned insole",
+      "Waterproof membrane",
+    ],
+    inStock: true,
+    reviews: [
+      {
+        id: "r12",
+        author: "Mike D.",
+        avatar: "/images/avatar-mike.jpg",
+        rating: 5,
+        date: "2024-11-01",
+        title: "Best work boot I've ever owned",
+        body: "I'm on my feet 10 hours a day and these are the most comfortable work boots I've tried. The safety features are solid and they look great off the job site too.",
+        verified: true,
+      },
+    ],
+  },
+];
+
+export const getProductById = (id: string): Product | undefined =>
+  products.find((p) => p.id === id);
+
+export const getFeaturedProducts = (): Product[] =>
+  products.filter((p) => p.badge).slice(0, 4);
+
+export const getRelatedProducts = (id: string, category: string): Product[] =>
+  products.filter((p) => p.id !== id && p.category === category).slice(0, 3);
+
+export const getAllCategories = (): string[] =>
+  Array.from(new Set(products.map((p) => p.category)));
+
+export const getAllColors = (): string[] =>
+  Array.from(new Set(products.flatMap((p) => p.colors)));
+
+export const getAllSizes = (): number[] =>
+  Array.from(new Set(products.flatMap((p) => p.sizes))).sort((a, b) => a - b);
